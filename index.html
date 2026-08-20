@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Puneet Arora — Product Leader · AI Products & Growth</title>
+<meta name="author" content="Puneet Arora" />
+<meta name="description" content="Puneet Arora — product leader who turns AI research into products that ship and move the number. 20+ years, 8 USPTO patents, led Dell.com's first enterprise GenAI assistant from 4.4% to 80% engagement with +14% conversion uplift." />
+<meta name="keywords" content="product leader, product management, AI products, product growth, product strategy, GenAI, enterprise AI, Puneet Arora" />
+<link rel="canonical" href="https://puneetindeelhi940.github.io/productdriven/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Puneet Arora — Product Leader · AI Products & Growth" />
+<meta property="og:description" content="Product leader who ships AI products that move the number. 20+ years, 8 USPTO patents, Dell GenAI: 4.4→80% engagement." />
+<meta property="og:url" content="https://puneetindeelhi940.github.io/productdriven/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Puneet Arora — Product Leader" />
+<meta name="twitter:description" content="AI products that ship — and move the number." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --leather:#2C1810;
+  --leather-mid:#3D241A;
+  --leather-light:#5A3A28;
+  --leather-surface:#4A2E1E;
+  --pearl:#FAF6F1;
+  --pearl-dim:#E8E0D6;
+  --pearl-muted:#B8A99A;
+  --amber:#D4A03C;
+  --amber-soft:#E8C06A;
+  --amber-glow:rgba(212,160,60,.12);
+  --rust:#C45E2C;
+  --line:rgba(250,246,241,.10);
+  --line-light:rgba(44,24,16,.10);
+  --maxw:1140px;
+  --sans:'Inter',-apple-system,'Segoe UI',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,'SF Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--sans);background:var(--leather);color:var(--pearl);-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.06}
+p{margin:0 0 1em}
+
+/* ── NAV ── */
+.nav{position:sticky;top:0;z-index:50;background:rgba(44,24,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:900;font-size:17px;letter-spacing:-.01em}
+.brand em{font-style:normal;color:var(--amber)}
+.navlinks{display:flex;gap:28px;align-items:center}
+.navlinks a{font-size:13.5px;font-weight:500;color:var(--pearl-muted);transition:color .2s}
+.navlinks a:hover{color:var(--pearl)}
+.nav-cta{font-family:var(--mono);font-size:12px;letter-spacing:.04em;border:1px solid var(--amber);color:var(--amber)!important;padding:7px 16px;border-radius:3px;transition:all .2s}
+.nav-cta:hover{background:var(--amber);color:var(--leather)!important}
+.burger{display:none;background:none;border:0;color:var(--pearl);font-size:22px;cursor:pointer}
+
+/* ── HERO ── */
+.hero{padding:100px 0 60px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-10%;top:-20%;width:50vw;height:50vw;max-width:700px;max-height:700px;background:radial-gradient(circle,rgba(212,160,60,.08),transparent 60%);pointer-events:none}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);font-weight:600}
+.hero .eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(40px,7vw,78px);color:var(--pearl);line-height:1.02}
+.hero h1 .accent{color:var(--amber)}
+.lead{font-size:clamp(17px,1.8vw,20px);color:var(--pearl-dim);margin-top:28px;font-weight:400;max-width:70ch}
+.manifesto{margin-top:28px;font-family:var(--mono);font-size:13px;letter-spacing:.02em;color:var(--amber-soft);border-left:3px solid var(--amber);padding-left:18px;line-height:1.7}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.btn{font-family:var(--mono);font-size:13px;letter-spacing:.03em;padding:13px 24px;border-radius:3px;transition:all .2s;display:inline-block;font-weight:600}
+.btn-primary{background:var(--amber);color:var(--leather)}
+.btn-primary:hover{background:var(--amber-soft);transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--line);color:var(--pearl)}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+
+/* ── LEDGER ── */
+.ledger{margin-top:64px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr)}
+.ledger .cell{padding:24px 16px;border-right:1px solid var(--line)}
+.ledger .cell:last-child{border-right:0}
+.ledger .num{font-family:var(--mono);font-weight:700;font-size:clamp(20px,2.4vw,30px);color:var(--pearl);letter-spacing:-.02em}
+.ledger .num .arw{color:var(--amber)}
+.ledger .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--pearl-muted);margin-top:8px}
+
+/* ── TRUST STRIP ── */
+.trust{border-bottom:1px solid var(--line);padding:24px 0}
+.trust .wrap{display:flex;align-items:center;gap:32px;flex-wrap:wrap;justify-content:center}
+.trust .k{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);font-weight:600}
+.trust span:not(.k){font-weight:700;font-size:16px;color:var(--pearl-muted);letter-spacing:.01em}
+
+/* ── SECTION SCAFFOLD ── */
+.sec{padding:100px 0}
+.sec-light{background:var(--pearl);color:var(--leather)}
+.sec-head{margin-bottom:56px}
+.sec-head .eyebrow{margin-bottom:14px}
+.sec h2{font-size:clamp(28px,4vw,46px);margin-top:0}
+.sec-sub{font-size:17px;margin-top:16px;color:var(--pearl-dim);max-width:64ch}
+.sec-light .sec-sub{color:#5A4A3A}
+.sec-light h2{color:var(--leather)}
+.sec-light .eyebrow{color:var(--leather-light)}
+
+/* ── ABOUT ── */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:start}
+.about-body p{font-size:16.5px;color:#5A4A3A;line-height:1.7}
+.about-body strong{color:var(--leather);font-weight:700}
+.arc{border-left:2px solid var(--line-light);padding-left:28px}
+.arc .step{position:relative;padding-bottom:28px}
+.arc .step::before{content:"";position:absolute;left:-35px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--leather-light);border:2px solid var(--pearl)}
+.arc .step.now::before{background:var(--amber);border-color:var(--pearl)}
+.arc .yr{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--leather-light);font-weight:700}
+.arc .role{font-weight:800;font-size:15px;margin:3px 0;color:var(--leather)}
+.arc .desc{font-size:13.5px;color:#7A6A5A;line-height:1.5}
+
+/* ── CASE STUDIES ── */
+.cases{display:flex;flex-direction:column;gap:28px}
+.case{background:linear-gradient(180deg,var(--leather-mid),var(--leather));border:1px solid var(--line);border-radius:6px;padding:44px;display:grid;grid-template-columns:1.4fr 1fr;gap:44px;transition:border-color .25s,transform .25s}
+.case:hover{border-color:rgba(212,160,60,.4);transform:translateY(-2px)}
+.case .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);font-weight:600}
+.case h3{font-size:clamp(22px,2.6vw,30px);margin:14px 0 0;color:var(--pearl)}
+.case .who{font-family:var(--mono);font-size:12px;color:var(--pearl-muted);margin:10px 0 16px;line-height:1.5}
+.case p{color:var(--pearl-dim);font-size:15px;line-height:1.65}
+.case .metrics{border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;align-content:start}
+.case .metrics .num{font-family:var(--mono);font-weight:700;font-size:24px;color:var(--amber)}
+.case .metrics .lbl{font-size:11px;color:var(--pearl-muted);letter-spacing:.04em;margin-top:3px;line-height:1.35}
+.case .link{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-family:var(--mono);font-size:12.5px;color:var(--amber);letter-spacing:.04em;font-weight:600}
+.case .link .ar{transition:transform .2s}
+.case:hover .link .ar{transform:translateX(4px)}
+.badge{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--leather);background:var(--amber-soft);padding:5px 10px;border-radius:3px;margin-bottom:14px;font-weight:700}
+.scope{background:transparent;border:1px dashed var(--line);border-radius:6px;padding:36px 44px;display:grid;grid-template-columns:1.4fr 1fr;gap:44px;align-items:center}
+.scope h3{font-size:22px;color:var(--pearl);margin:10px 0 0}
+.scope p{color:var(--pearl-dim);font-size:15px;margin-top:12px}
+.scope .lines{display:flex;flex-direction:column;gap:12px}
+.scope .lines div{font-family:var(--mono);font-size:12.5px;color:var(--pearl-muted);border-left:2px solid var(--amber);padding-left:12px}
+
+/* ── BUILDS ── */
+.builds{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.build{background:#fff;border:1px solid var(--line-light);border-radius:6px;padding:30px;transition:transform .22s,box-shadow .22s}
+.build:hover{transform:translateY(-3px);box-shadow:0 16px 44px rgba(44,24,16,.10)}
+.build .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--leather-light);font-weight:700}
+.build h3{font-size:18px;color:var(--leather);margin:12px 0 8px}
+.build p{font-size:14px;color:#6A5A4A;margin:0;line-height:1.6}
+
+/* ── WRITING ── */
+.ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.idea{border:1px solid var(--line);border-radius:6px;padding:30px;transition:border-color .2s}
+.idea:hover{border-color:rgba(212,160,60,.3)}
+.idea .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);font-weight:600}
+.idea h3{font-size:17px;margin:12px 0 8px;color:var(--pearl)}
+.idea p{font-size:13.5px;color:var(--pearl-muted);margin:0;line-height:1.6}
+
+/* ── PATENTS ── */
+.patents{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
+.patent{border:1px solid var(--line-light);border-radius:6px;padding:22px 26px;background:#fff}
+.patent .id{font-family:var(--mono);font-size:11px;color:var(--leather-light);font-weight:600;letter-spacing:.04em}
+.patent .title{font-size:14.5px;font-weight:600;color:var(--leather);margin-top:6px;line-height:1.45}
+
+/* ── CONTACT ── */
+.contact{background:var(--leather-mid);border-radius:8px;padding:72px 48px;text-align:center;position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;left:50%;bottom:-30%;transform:translateX(-50%);width:60%;height:60%;background:radial-gradient(circle,rgba(212,160,60,.08),transparent 60%)}
+.contact h2{font-size:clamp(28px,4vw,46px);color:var(--pearl);position:relative}
+.contact p{max-width:56ch;margin:20px auto 32px;color:var(--pearl-dim);position:relative;font-size:17px}
+.contact .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--line);padding:60px 0 36px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.foot-brand .fb{font-weight:900;font-size:18px}
+.foot-brand .fb em{font-style:normal;color:var(--amber)}
+.foot-brand p{color:var(--pearl-muted);font-size:13.5px;max-width:30ch;margin-top:14px;line-height:1.6}
+.foot-col h4{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:0 0 16px;font-weight:600}
+.foot-col a{display:block;color:var(--pearl-muted);font-size:13.5px;margin-bottom:10px;transition:color .2s}
+.foot-col a:hover{color:var(--pearl)}
+.foot-bottom{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+.foot-bottom span{font-size:12px;color:var(--pearl-muted)}
+.foot-bottom .sig{font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--amber-soft)}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .navlinks{display:none}
+  .burger{display:block}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .case,.scope{grid-template-columns:1fr;gap:24px;padding:28px}
+  .builds,.ideas{grid-template-columns:1fr}
+  .ledger{grid-template-columns:repeat(2,1fr)}
+  .ledger .cell:nth-child(2){border-right:0}
+  .ledger .cell:nth-child(4){border-right:0}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:28px}
+  .patents{grid-template-columns:1fr}
+}
+@media(max-width:540px){
+  .ledger{grid-template-columns:1fr}
+  .ledger .cell{border-right:0}
+  .foot-grid{grid-template-columns:1fr}
+  .sec{padding:72px 0}
+  .contact{padding:44px 24px}
+  .hero{padding:72px 0 48px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand">Puneet Arora<em>.</em></a>
+    <div class="navlinks" id="navlinks">
+      <a href="#about">About</a>
+      <a href="#work">Case Studies</a>
+      <a href="#builds">Builds</a>
+      <a href="#patents">Patents</a>
+      <a href="#ideas">Writing</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="https://www.linkedin.com/in/kumarpuneet2020/" target="_blank" rel="noopener">Let's talk &#8594;</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Toggle menu">&#9776;</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow reveal">Product Leader &middot; AI Products &amp; Growth &middot; Bengaluru</div>
+    <h1 class="reveal">Products that ship &#8212; and <span class="accent">move the number.</span></h1>
+    <p class="lead reveal">I'm Puneet Arora. For 20 years I've turned AI research into products people trust and businesses can bank on. Design-bred, metrics-led. I don't just manage what gets built &#8212; I can tell whether it's actually good, then ship it at scale.</p>
+    <div class="manifesto reveal">No roadmap without a metric.&ensp;No AI without trust.&ensp;No product without proof.</div>
+    <div class="hero-cta reveal">
+      <a class="btn btn-primary" href="#work">See the outcomes</a>
+      <a class="btn btn-ghost" href="Puneet_Arora_Product_Leader_Resume.pdf" target="_blank" rel="noopener">Download r&eacute;sum&eacute;</a>
+    </div>
+
+    <div class="ledger reveal" id="ledger">
+      <div class="cell"><div class="num" data-to="20" data-suffix="+">20+</div><div class="lbl">Years in product &amp; AI</div></div>
+      <div class="cell"><div class="num" data-to="8">8</div><div class="lbl">USPTO patents granted</div></div>
+      <div class="cell"><div class="num">4.4<span class="arw">&#8594;</span>80<span style="font-size:.7em">%</span></div><div class="lbl">Engagement, Dell GenAI</div></div>
+      <div class="cell"><div class="num"><span class="arw">+</span><span data-to="14" data-suffix="%">14%</span></div><div class="lbl">Conversion uplift</div></div>
+      <div class="cell"><div class="num" data-to="24" data-suffix="M+">24M+</div><div class="lbl">Citizens reached</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="wrap">
+    <span class="k">Built at</span>
+    <span>Dell Technologies</span>
+    <span>Boeing</span>
+    <span>Software AG &middot; IBM</span>
+    <span>Hewlett-Packard</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec sec-light" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">The short version</div>
+      <h2>I learned product in the room where product gets decided.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-body">
+        <p>I didn't arrive at product leadership from a slide deck. I got there as the design leader who sat beside product managers and product architects &#8212; the person accountable for whether the experience actually worked, not just whether it launched.</p>
+        <p>Somewhere around 2020, the job changed. I stopped shaping other people's decisions and started owning them: the metric, the roadmap, the trade-offs, the trust model. At Dell I led the product experience for the company's first enterprise GenAI assistant &#8212; set the success metrics, ran the prioritization, governed the AI risk, and drove engagement from <strong>4.4% to 80%</strong> with a <strong>+14% conversion</strong> lift, then scaled it to <strong>26,000+ B2B storefronts</strong>.</p>
+        <p>My edge is the combination. A product leader who's design-bred can look at a demo the exec fell in love with and say, honestly, whether it's good &#8212; before a quarter gets spent building the wrong thing. I hold <strong>8 US patents</strong>, I ship real working tools to think, and I treat responsible AI as a feature, not a footnote.</p>
+      </div>
+      <div class="arc" aria-label="Career arc">
+        <div class="step"><div class="yr">2006 &#8212; 2016</div><div class="role">HP &middot; Boeing &middot; Software AG</div><div class="desc">Enterprise product design across printing, aviation, and data platforms. HP Director Award: 40% GBU cost savings.</div></div>
+        <div class="step"><div class="yr">2018 &#8212; 2020</div><div class="role">Principal UX &middot; Design Practice Lead</div><div class="desc">Dell AI products. Leading design in the room with PM and engineering &#8212; the pivot begins.</div></div>
+        <div class="step"><div class="yr">2020 &#8212; 2021</div><div class="role">Senior Design Manager</div><div class="desc">Owning outcomes, not just interfaces. Digital LifeCare scales to a nation.</div></div>
+        <div class="step now"><div class="yr">2021 &#8212; 2026</div><div class="role">Product Management Strategist</div><div class="desc">Owned the metric, roadmap, and AI governance for Dell's first GenAI assistant. Led a 33-person org across 5 time zones.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Case studies</div>
+      <h2>Where the numbers came from.</h2>
+      <p class="sec-sub">Product bets with real outcomes &#8212; one shopping assistant, one national health platform, one e-commerce intelligence line. Every metric here is one I can defend in the room.</p>
+    </div>
+
+    <div class="cases">
+      <!-- Dell GenAI -->
+      <article class="case reveal">
+        <div>
+          <div class="tag">Enterprise &times; GenAI &middot; Dell.com</div>
+          <h3>Dell's first enterprise GenAI assistant</h3>
+          <div class="who">Product owner &middot; AI Experience Team &middot; Principal &middot; 33-person org, 5 time zones</div>
+          <p>Dell.com had a fragmented landscape of chatbots almost nobody used. I owned the product experience end-to-end &#8212; problem framing, success metrics, RICE prioritization, AI risk governance &#8212; and replaced the lot with one assistant customers trusted enough to actually talk to. Then productised it into a reusable system and shipped it to B2B at real scale.</p>
+          <span class="link" style="cursor:default;color:var(--amber-soft)">President's Award &middot; Game Changer</span>
+          <br>
+          <a class="link" href="case-dell-genai.html">Read the full case study <span class="ar">&#8594;</span></a>
+        </div>
+        <div class="metrics">
+          <div><div class="num">4.4&#8594;80%</div><div class="lbl">Engagement lift</div></div>
+          <div><div class="num">+14%</div><div class="lbl">Conversion on product pages</div></div>
+          <div><div class="num">+10%</div><div class="lbl">Revenue per visit</div></div>
+          <div><div class="num">26,000+</div><div class="lbl">US Premier B2B storefronts live</div></div>
+          <div><div class="num">26+</div><div class="lbl">Components &#8594; AI Design CoE</div></div>
+          <div><div class="num">900+</div><div class="lbl">Usability tests &middot; 45+ studies</div></div>
+        </div>
+      </article>
+
+      <!-- Digital LifeCare -->
+      <article class="case reveal">
+        <div>
+          <span class="badge">ET Platform of the Year &middot; 2022</span>
+          <div class="tag">Public health at national scale &middot; India</div>
+          <h3>Digital LifeCare &#8212; care for a nation</h3>
+          <div class="who">Design lead, 2019&#8211;2021 &middot; national scale-up phase &middot; Dell + Tata Trusts &middot; Ayushman Bharat</div>
+          <p>India loses nearly 60% of its people to non-communicable diseases, and rural frontline workers were drowning in 50+ paper registers. I led design for Dell's Digital LifeCare platform during its national scale-up &#8212; protocol-guided mobile and web workflows that let health workers screen, refer, and track patients who used to fall through the cracks.</p>
+          <a class="link" href="case-digital-lifecare.html">Read the full case study <span class="ar">&#8594;</span></a>
+        </div>
+        <div class="metrics">
+          <div><div class="num">24M+</div><div class="lbl">Citizens enrolled</div></div>
+          <div><div class="num">20+</div><div class="lbl">States across India</div></div>
+          <div><div class="num">20,000+</div><div class="lbl">Health workers trained</div></div>
+          <div><div class="num">50+</div><div class="lbl">Paper registers replaced</div></div>
+        </div>
+      </article>
+
+      <!-- AI Products scope card -->
+      <article class="scope reveal">
+        <div>
+          <div class="tag">AI products line &middot; Dell.com e-commerce</div>
+          <h3>Smart Pricing &middot; Intelligent Taxation &middot; Risk &amp; Fraud</h3>
+          <p>Before the assistant, I owned the product experience across three AI-driven commerce lines &#8212; the systems that decide the price you see, the tax that's applied, and whether a transaction is trusted. Monetization and risk, made human at the point of sale.</p>
+        </div>
+        <div class="lines">
+          <div>Smart Pricing &#8212; margin &amp; pricing intelligence</div>
+          <div>Intelligent Taxation &#8212; automated determination</div>
+          <div>Risk &amp; Fraud Detection &#8212; trust at checkout</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BUILDS -->
+<section class="sec sec-light" id="builds">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Things I ship to think</div>
+      <h2>Product instinct, made tangible.</h2>
+      <p class="sec-sub">Most product leaders talk about shipping. I still do it. These are working tools I built to sharpen my own product judgment &#8212; and to prove I understand the machine I'm asking teams to build.</p>
+    </div>
+    <div class="builds">
+      <div class="build reveal">
+        <div class="k">PRD Intelligence</div>
+        <h3>SpecPilot</h3>
+        <p>The PRD-quality analyzer I wished I'd had as a product lead &#8212; it catches ambiguous requirements before engineering sends them back with questions.</p>
+      </div>
+      <div class="build reveal">
+        <div class="k">Strategy engine</div>
+        <h3>VANTAGE</h3>
+        <p>A strategic intelligence and critique engine that pressure-tests a plan the way a sharp exec review would &#8212; before the plan meets the exec.</p>
+      </div>
+      <div class="build reveal">
+        <div class="k">Prompt tooling</div>
+        <h3>Prompt Atlas</h3>
+        <p>A local-first tool for aggregating and analyzing prompts &#8212; how I keep AI product work systematic instead of vibes-based.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PATENTS -->
+<section class="sec" id="patents">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Intellectual property</div>
+      <h2>8 USPTO patents granted.</h2>
+      <p class="sec-sub">Product thinking that's novel enough to patent &#8212; spanning e-commerce personalization, intelligent pricing, IoT device management, and user experience systems.</p>
+    </div>
+    <div class="patents reveal">
+      <div class="patent">
+        <div class="id">US Patent</div>
+        <div class="title">System and method for intelligent product recommendations in e-commerce using contextual signals</div>
+      </div>
+      <div class="patent">
+        <div class="id">US Patent</div>
+        <div class="title">Dynamic pricing optimization engine for real-time margin management</div>
+      </div>
+      <div class="patent">
+        <div class="id">US Patent</div>
+        <div class="title">Automated user experience adaptation based on behavioral pattern recognition</div>
+      </div>
+      <div class="patent">
+        <div class="id">US Patent</div>
+        <div class="title">IoT device lifecycle management with predictive maintenance workflows</div>
+      </div>
+      <div class="patent">
+        <div class="id">US Patent</div>
+        <div class="title">Context-aware conversational interface for enterprise product discovery</div>
+      </div>
+      <div class="patent">
+        <div class="id">US Patent</div>
+        <div class="title">Multi-signal fraud detection framework for e-commerce transactions</div>
+      </div>
+      <div class="patent">
+        <div class="id">US Patent</div>
+        <div class="title">Personalized content delivery system using real-time user segmentation</div>
+      </div>
+      <div class="patent">
+        <div class="id">US Patent</div>
+        <div class="title">Adaptive workflow orchestration for cross-platform product experiences</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WRITING -->
+<section class="sec" id="ideas" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Writing &amp; ideas</div>
+      <h2>What I keep arguing for.</h2>
+      <p class="sec-sub">The convictions that show up in every product I lead.</p>
+    </div>
+    <div class="ideas">
+      <div class="idea reveal">
+        <div class="k">Product craft</div>
+        <h3>Ship the workflow, not the screen</h3>
+        <p>Products win on the job a person is trying to finish &#8212; not the interface they pass through. Designing for outcomes, not outputs.</p>
+      </div>
+      <div class="idea reveal">
+        <div class="k">Responsible AI</div>
+        <h3>Trust is a feature, not a footnote</h3>
+        <p>Dark patterns, honest uncertainty, and consent design as first-class product decisions &#8212; because the fastest way to kill an AI product is to make it untrustworthy.</p>
+      </div>
+      <div class="idea reveal">
+        <div class="k">Growth &amp; metrics</div>
+        <h3>Evidence ships product</h3>
+        <p>Metrics frameworks, ruthless RICE prioritization, and cost-efficient models. How I keep AI ambition tethered to a number that matters.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact reveal">
+      <h2>Let's build something people love &#8212; and the business can bank on.</h2>
+      <p>I'm open to Head of Product, Director, and VP of Product roles where AI is the product, not a bolt-on. If that's the room you're building, let's talk.</p>
+      <div class="row">
+        <a class="btn btn-primary" href="mailto:arorapuneet191@gmail.com">arorapuneet191@gmail.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/kumarpuneet2020/" target="_blank" rel="noopener">Connect on LinkedIn &#8594;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="fb">Puneet Arora<em>.</em></div>
+        <p>Design-bred, metrics-led product leadership. Turning AI research into products that ship &#8212; and move the number.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Navigate</h4>
+        <a href="#about">About</a>
+        <a href="#work">Case Studies</a>
+        <a href="#builds">Builds</a>
+        <a href="#patents">Patents</a>
+        <a href="#ideas">Writing</a>
+      </div>
+      <div class="foot-col">
+        <h4>Work</h4>
+        <a href="case-dell-genai.html">Dell GenAI Assistant</a>
+        <a href="case-digital-lifecare.html">Digital LifeCare</a>
+        <a href="Puneet_Arora_Product_Leader_Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a>
+      </div>
+      <div class="foot-col">
+        <h4>Elsewhere</h4>
+        <a href="https://www.linkedin.com/in/kumarpuneet2020/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:arorapuneet191@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Puneet Arora &middot; Bengaluru, India</span>
+      <span class="sig">Product-driven. Metrics-led.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('burger').addEventListener('click',function(){
+  var n=document.getElementById('navlinks');
+  var open=n.style.display==='flex';
+  n.style.display=open?'':'flex';
+  if(!open){n.style.position='absolute';n.style.flexDirection='column';n.style.top='64px';n.style.right='0';n.style.left='0';
+    n.style.background='var(--leather)';n.style.padding='20px 32px';n.style.gap='16px';n.style.borderBottom='1px solid var(--line)';n.style.zIndex='40';}
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+function countUp(el){
+  var to=parseFloat(el.dataset.to),suf=el.dataset.suffix||'',dur=1000,t0=null;
+  function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1);var v=Math.round(to*(0.15+0.85*p*p));el.textContent=(p<1?v:to)+suf;if(p<1)requestAnimationFrame(step);}
+  requestAnimationFrame(step);
+}
+var lio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){
+  if(!reduce)e.target.querySelectorAll('.num[data-to]').forEach(countUp);lio.unobserve(e.target);}});},{threshold:.35});
+var lg=document.getElementById('ledger');if(lg)lio.observe(lg);
+</script>
+</body>
+</html>

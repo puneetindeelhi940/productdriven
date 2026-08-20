@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dell's First Enterprise GenAI Assistant &#8212; Case Study &middot; Puneet Arora</title>
+<meta name="author" content="Puneet Arora" />
+<meta name="description" content="How Puneet Arora owned the product experience for Dell.com's first enterprise GenAI assistant &#8212; 4.4% to 80% engagement, +14% conversion, scaled to 26,000+ B2B storefronts." />
+<meta name="keywords" content="GenAI case study, product leadership, AI assistant, enterprise AI, Dell, product growth, conversion optimization" />
+<link rel="canonical" href="https://puneetindeelhi940.github.io/productdriven/case-dell-genai.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{--leather:#2C1810;--leather-mid:#3D241A;--leather-light:#5A3A28;--leather-surface:#4A2E1E;--pearl:#FAF6F1;--pearl-dim:#E8E0D6;--pearl-muted:#B8A99A;--amber:#D4A03C;--amber-soft:#E8C06A;--line:rgba(250,246,241,.10);--maxw:960px;--sans:'Inter',-apple-system,'Segoe UI',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,'SF Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--leather);color:var(--pearl);-webkit-font-smoothing:antialiased;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.08;margin:0}
+p{margin:0 0 1.1em}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);font-weight:600}
+
+.nav{position:sticky;top:0;z-index:20;background:rgba(44,24,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{max-width:1140px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:900;font-size:17px}.brand em{font-style:normal;color:var(--amber)}
+.back{font-family:var(--mono);font-size:12.5px;color:var(--pearl-muted);font-weight:500}.back:hover{color:var(--amber)}
+
+.hero{padding:80px 0 48px}
+.hero .eyebrow{margin-bottom:20px}
+.hero h1{font-size:clamp(32px,5.4vw,54px)}
+.hero .dek{font-size:clamp(17px,2vw,20px);color:var(--pearl-dim);margin-top:24px}
+.meta{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.meta div{min-width:120px}
+.meta .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--pearl-muted);font-weight:600}
+.meta .v{font-size:14px;color:var(--pearl);margin-top:5px;font-weight:600}
+
+.ledger{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:16px 0 0}
+.ledger .cell{background:var(--leather);padding:24px 18px}
+.ledger .num{font-family:var(--mono);font-weight:700;font-size:26px;color:var(--amber)}
+.ledger .lbl{font-size:11px;color:var(--pearl-muted);margin-top:6px;line-height:1.35}
+
+.sec{padding:48px 0;border-top:1px solid var(--line)}
+.sec:first-of-type{border-top:0}
+.sec h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:6px}
+.sec .lead-in{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:14px;font-weight:600}
+.sec p{font-size:16.5px;color:var(--pearl-dim)}
+
+.bets{display:grid;gap:18px;margin-top:26px}
+.bet{border:1px solid var(--line);border-radius:6px;padding:26px 28px;background:linear-gradient(180deg,var(--leather-mid),var(--leather))}
+.bet h3{font-size:18px;color:var(--pearl);margin-bottom:8px}
+.bet p{font-size:15px;margin:0;color:var(--pearl-dim)}
+.bet .n{font-family:var(--mono);font-size:11px;color:var(--amber);letter-spacing:.12em;font-weight:700}
+
+.callout{border-left:3px solid var(--amber);padding:8px 0 8px 22px;margin:28px 0;font-size:17px;color:var(--amber-soft);font-family:var(--mono);line-height:1.5}
+
+.prod{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.prod .cell{border:1px solid var(--line);border-radius:6px;padding:20px}
+.prod .num{font-family:var(--mono);font-weight:700;font-size:22px;color:var(--pearl)}
+.prod .lbl{font-size:11.5px;color:var(--pearl-muted);margin-top:5px}
+
+.ndx{display:grid;gap:14px;margin-top:22px;counter-reset:d;list-style:none}
+.ndx li{padding-left:42px;position:relative;font-size:15.5px;color:var(--pearl-dim)}
+.ndx li::before{counter-increment:d;content:counter(d,decimal-leading-zero);position:absolute;left:0;top:1px;font-family:var(--mono);font-size:12px;color:var(--amber);font-weight:700}
+
+.cta{padding:60px 0 28px;text-align:center;border-top:1px solid var(--line)}
+.btn{font-family:var(--mono);font-size:13px;letter-spacing:.03em;padding:13px 24px;border-radius:3px;display:inline-block;margin:6px;font-weight:600}
+.btn-primary{background:var(--amber);color:var(--leather)}
+.btn-ghost{border:1px solid var(--line);color:var(--pearl)}
+
+footer{border-top:1px solid var(--line);padding:36px 0;margin-top:20px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--pearl-muted)}
+.foot .sig{font-family:var(--mono);color:var(--amber-soft);font-size:11px}
+.note{font-size:12px;color:var(--pearl-muted);font-style:italic;margin-top:14px}
+
+@media(max-width:720px){.ledger,.prod{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.ledger,.prod{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap"><a href="index.html" class="brand">Puneet Arora<em>.</em></a><a href="index.html" class="back">&#8592; All case studies</a></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Case study &middot; Enterprise &times; GenAI &middot; Dell.com</div>
+  <h1>Dell's first enterprise GenAI assistant.</h1>
+  <p class="dek">I owned the product experience for a shopping assistant customers finally trusted enough to use &#8212; and turned a near-dead surface into a growth and support engine, then scaled it to B2B.</p>
+  <div class="meta">
+    <div><div class="k">My role</div><div class="v">Product owner &middot; AI Experience Team (Principal)</div></div>
+    <div><div class="k">Team</div><div class="v">33-person org &middot; 5 time zones</div></div>
+    <div><div class="k">Shipped</div><div class="v">MVP Q3 FY25 &#8594; Pan-Dell + B2B</div></div>
+    <div><div class="k">Recognition</div><div class="v">President's Award &middot; Game Changer</div></div>
+  </div>
+  <div class="ledger">
+    <div class="cell"><div class="num">4.4&#8594;80%</div><div class="lbl">Engagement lift</div></div>
+    <div class="cell"><div class="num">+14%</div><div class="lbl">Conversion on product pages</div></div>
+    <div class="cell"><div class="num">+10%</div><div class="lbl">Revenue per visit</div></div>
+    <div class="cell"><div class="num">26,000+</div><div class="lbl">US Premier B2B storefronts live</div></div>
+    <div class="cell"><div class="num">26+</div><div class="lbl">Components &#8594; AI Design CoE</div></div>
+    <div class="cell"><div class="num">900+</div><div class="lbl">Usability tests &middot; 45+ studies</div></div>
+  </div>
+</div></header>
+
+<section class="sec"><div class="wrap">
+  <div class="lead-in">The problem</div>
+  <h2>A fragmented surface nobody used.</h2>
+  <p>As Dell scaled digital support and product guidance, customers hit a maze of disconnected virtual assistants &#8212; each tied to one domain or entry point. Users didn't know which bot could help with what, repeated themselves across channels, and lost confidence in self-service. For the business it meant missed conversion, unnecessary contact-center load, and inconsistent branding that eroded trust. The proof-of-concept on the product pages was engaging just <strong>4.4%</strong> of visitors. The tool existed; almost no one talked to it.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="lead-in">The mandate</div>
+  <h2>Own the outcome, not just the interface.</h2>
+  <p>I owned the product experience end-to-end: framing the problem, setting the success metrics, running prioritization with PM and engineering, governing AI risk with legal and brand, and defining the roadmap from MVP to pan-Dell scale. The remit crossed 12+ partner teams &#8212; analytics, content, legal, brand, support, marketing, business, sales, PM, and engineering &#8212; and the job was to make one assistant that could sell, support, and be trusted, without becoming three products in a trench coat.</p>
+  <div class="callout">The brief was never "add a chatbot." It was "earn enough trust that a customer will let AI help them spend money."</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="lead-in">The bets</div>
+  <h2>Five decisions that made the number.</h2>
+  <div class="bets">
+    <div class="bet"><div class="n">BET 01</div><h3>One assistant, not eight</h3><p>Replaced the fragmented bot landscape across Shop, Support, and My Account with a single unified assistant that carried context across entry points &#8212; killing the "which bot do I need?" tax at the root.</p></div>
+    <div class="bet"><div class="n">BET 02</div><h3>Answer first, explore second</h3><p>The core operating principle: deliver value before asking for anything. No login wall, no three-question interrogation. Clarity of what the assistant could do, up front &#8212; the single biggest driver of the engagement jump from 4.4% to 80%.</p></div>
+    <div class="bet"><div class="n">BET 03</div><h3>Trust as architecture</h3><p>Grounded answers in the live catalog (prices never generated by the model), surfaced honest uncertainty over false confidence, and shipped FTC-compliant disclosure &#8212; because the fastest way to kill an AI shopping tool is one confidently wrong price.</p></div>
+    <div class="bet"><div class="n">BET 04</div><h3>Govern at the speed of shipping</h3><p>Introduced a "pre-clearance" track that ran legal and AI review during design instead of after spec. Release blocks dropped sharply and engineering stopped treating legal as a wall and started treating it as a partner.</p></div>
+    <div class="bet"><div class="n">BET 05</div><h3>Productise, don't prototype</h3><p>Turned the tested experience into 26+ reusable components in a shared library, adopted into the Dell Design System and the AI Design Center of Excellence &#8212; so the next team shipped in days, not quarters. That's what turned a feature into a platform capability.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="lead-in">The outcome</div>
+  <h2>Trust converted &#8212; and it held.</h2>
+  <p>Engagement went from <strong>4.4% to 80%</strong>. Conversion lifted <strong>+14%</strong> on product display pages with a <strong>+10%</strong> increase in revenue per visit &#8212; and the lift held, because the assistant was honest about what it knew and useful when it didn't. Then it scaled beyond a demo: live across <strong>26,000+ US Premier storefronts</strong> for B2B, and extended to Alienware. Every major call was earned against evidence &#8212; 900+ usability tests across 45+ studies.</p>
+  <div class="prod">
+    <div class="cell"><div class="num">38.1K</div><div class="lbl">Unique users engaged (Q4 FY25)</div></div>
+    <div class="cell"><div class="num">49.9K</div><div class="lbl">Chats across Dell.com</div></div>
+    <div class="cell"><div class="num">59%</div><div class="lbl">"Helpful" upvote rate on responses</div></div>
+  </div>
+  <p class="note">Figures reflect internal design documentation shared with permission; production metrics current as of Q4 FY25.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="lead-in">Honest retrospective</div>
+  <h2>What I'd do differently.</h2>
+  <ol class="ndx">
+    <li>Build the measurement framework before the product. Analytics landed weeks after the MVP, and we lost attributable data we never got back. Instrumentation should be a day-one deliverable, not a retrofit.</li>
+    <li>Invest in evaluation tooling earlier. We had prompt libraries before we had a great way to measure prompt drift across verticals &#8212; "screenshots in Slack" is fine for a sprint, expensive across 33 people.</li>
+    <li>Codify the implicit rules sooner. "The configurator is the source of truth" lived in our heads for a year before we wrote it down, and we paid a weekly tax in debates that were already settled.</li>
+  </ol>
+</div></section>
+
+<div class="cta"><div class="wrap">
+  <a class="btn btn-primary" href="case-digital-lifecare.html">Next: Digital LifeCare &#8594;</a>
+  <a class="btn btn-ghost" href="index.html">&#8592; Back to all work</a>
+</div></div>
+
+<footer><div class="wrap"><div class="foot">
+  <span>&copy; 2026 Puneet Arora &middot; Bengaluru, India</span>
+  <span class="sig">Product-driven. Metrics-led.</span>
+</div></div></footer>
+</body>
+</html>
