@@ -136,7 +136,7 @@ p{margin:0 0 1em}
 .scope .lines div{font-family:var(--mono);font-size:12.5px;color:var(--pearl-muted);border-left:2px solid var(--amber);padding-left:12px}
 
 /* ── BUILDS ── */
-.builds{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.builds{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:22px}
 .build{background:#fff;border:1px solid var(--line-light);border-radius:6px;padding:30px;transition:transform .22s,box-shadow .22s}
 .build:hover{transform:translateY(-3px);box-shadow:0 16px 44px rgba(44,24,16,.10)}
 .build .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--leather-light);font-weight:700}
@@ -376,6 +376,12 @@ footer{border-top:1px solid var(--line);padding:60px 0 36px}
         <div class="k">Intelligence &middot; curation</div>
         <h3>AI News Terminal</h3>
         <p>A curated AI and product news feed I built to stay ahead of the curve &#8212; the signal I use to spot what's next in AI product strategy.</p>
+        <span style="display:inline-block;margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--leather-light);font-weight:600;letter-spacing:.04em">Try it &#8594;</span>
+      </a>
+      <a class="build reveal" href="decisioniq.html">
+        <div class="k">Product intelligence &middot; AI</div>
+        <h3>DecisionIQ</h3>
+        <p>A working product analytics platform that doesn't just show PMs what happened &#8212; it explains why, who's affected, and what to do next. Signal to decision.</p>
         <span style="display:inline-block;margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--leather-light);font-weight:600;letter-spacing:.04em">Try it &#8594;</span>
       </a>
     </div>
